@@ -1,6 +1,6 @@
 # My First Project
 
-This is a sample project to demonstrate how pull requets work in GitHub.
+This is a sample project to demonstrate how pull requests work in GitHub.
 
 ## Getting Started
 
